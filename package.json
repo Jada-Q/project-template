@@ -1,0 +1,15 @@
+{
+  "name": "project-template",
+  "version": "1.0.0",
+  "description": "Standard project template with open-source publishing workflow",
+  "license": "MIT",
+  "author": "Jada-Q",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jada-Q/project-template.git"
+  },
+  "scripts": {
+    "postinstall": "bash scripts/setup-hooks.sh",
+    "check": "bash scripts/publish-check.sh"
+  }
+}
